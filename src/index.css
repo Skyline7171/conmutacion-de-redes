@@ -1,0 +1,36 @@
+:root {
+  color-scheme: dark;
+  background-color: #121212;
+  color: rgba(255, 255, 255, 0.87);
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+html, body {
+  /* Es obligatorio que el alto sea auto para que Lenis funcione bien */
+  height: auto;
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+  color: white;
+  
+  overflow-x: hidden;
+}
+
+/* Para que el scroll se detenga de forma elegante en dispositivos móviles */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}

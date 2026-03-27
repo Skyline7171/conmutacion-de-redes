@@ -1,0 +1,129 @@
+:root {
+  --bg-dark: #0f172a;
+  --bg-darker: #0b1221;
+  --surface: rgba(15, 23, 42, 0.75);
+  --surface-border: rgba(148, 163, 184, 0.35);
+  --text-primary: #e0e7ff;
+  --text-muted: #94a3b8;
+  --accent-1: #8b5cf6;
+  --accent-2: #3b82f6;
+  --accent-3: #38bdf8;
+}
+
+body {
+  background-color: var(--bg-darker);
+  color: var(--text-primary);
+  margin: 0;
+  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
+}
+
+.hero-header {
+  min-height: 100vh;
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(120deg, #1f2937 0%, #111827 50%, #131a2d 100%);
+  border-bottom: 1px solid rgba(94, 108, 129, 0.35);
+}
+
+.hero-header h1 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+  max-width: 760px;
+  font-weight: 800;
+  color: white;
+}
+
+.hero-header h1 span {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: #c7d2fe;
+  margin: 0.25rem 0 1.2rem;
+  max-width: 760px;
+}
+
+.hero-header p {
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+
+.scroll-indicator {
+  margin-top: 2rem;
+  font-size: 2rem;
+  animation: bounce 2s infinite;
+  color: #a5b4fc;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 2rem;
+  color: #94a3b8;
+  background-color: #0a0f1d;
+}
+
+.comparison-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem 4rem;
+  background-color: var(--bg-dark);
+}
+
+.comparison-section h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  margin-bottom: 1.2rem;
+  color: var(--text-primary);
+}
+
+.table-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  overflow-x: auto;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+}
+
+.comparison-table th,
+.comparison-table td {
+  border: 1px solid var(--surface-border);
+  padding: 0.9rem 0.85rem;
+  text-align: left;
+  color: var(--text-primary);
+}
+
+.comparison-table thead th {
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+  font-weight: 700;
+}
+
+.comparison-table tbody tr:nth-child(odd) {
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.comparison-table tbody tr:hover {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+  40% {transform: translateY(-10px);}
+  60% {transform: translateY(-5px);}
+}
